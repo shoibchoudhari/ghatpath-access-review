@@ -27,12 +27,12 @@ Other issues include enabled accounts for leavers and expired contractors, exces
 | `POST_EXIT_ACTIVITY` | 1 | 1 | 0 | 1 | 0 | 3 |
 | `CONTRACTOR_EXPIRED` | 1 | 1 | 0 | 1 | 0 | 3 |
 | `EXCESS_ROLE` | 0 | 4 | 3 | 1 | 0 | 8 |
-| `DORMANT` | 6 | 2 | 1 | 2 | 0 | 11 |
+| `DORMANT` | 5 | 2 | 1 | 2 | 0 | 10 |
 | `UNMATCHED_ACCOUNT` | 1 | 1 | 1 | 1 | 0 | 4 |
 | `UNREGISTERED_SERVICE` | 1 | 1 | 1 | 0 | 0 | 3 |
 | `ORPHANED_OWNER` | 1 | 0 | 0 | 0 | 0 | 1 |
 | `SOD_CONFLICT` | 0 | 2 | 2 | 0 | 2 | 6 |
-| **Total** | **13** | **15** | **9** | **9** | **2** | **48** |
+| **Total** | **12** | **15** | **9** | **9** | **2** | **47** |
 
 ### Severity summary
 
@@ -41,8 +41,8 @@ Other issues include enabled accounts for leavers and expired contractors, exces
 | Critical | 3 |
 | High | 22 |
 | Medium | 12 |
-| Low | 11 |
-| **Total** | **48** |
+| Low | 10 |
+| **Total** | **47** |
 
 Critical findings are all `POST_EXIT_ACTIVITY`. High findings comprise `LEAVER_ENABLED`, `CONTRACTOR_EXPIRED`, `UNMATCHED_ACCOUNT`, and `SOD_CONFLICT`. Medium findings comprise `EXCESS_ROLE`, `UNREGISTERED_SERVICE`, and `ORPHANED_OWNER`. Low findings are `DORMANT`.
 
