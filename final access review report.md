@@ -13,7 +13,7 @@
 
 A quarterly access review was performed using the HR employee roster, contractor register, four system account exports, VPN session records, the role matrix, the service-account register, and the segregation-of-duties (SoD) rules.
 
-The review identified **48 findings: 3 Critical, 22 High, 12 Medium, and 11 Low**. The most urgent issue is activity after a person's permitted access end date. Three post-exit activity findings were identified across the Directory, Booking Console, and VPN. These must be escalated immediately as potential security incidents.
+The review identified **47 findings: 3 Critical, 22 High, 12 Medium, and 10 Low**. The most urgent issue is activity after a person's permitted access end date. Three post-exit activity findings were identified across the Directory, Booking Console, and VPN. These must be escalated immediately as potential security incidents.
 
 Other issues include enabled accounts for leavers and expired contractors, excessive permissions, dormant accounts, unmatched accounts, unregistered non-person accounts, an orphaned service-account owner, and SoD conflicts.
 
